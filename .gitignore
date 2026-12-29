@@ -1,0 +1,7 @@
+.env*
+secrets/
+*.pem
+*.key
+.worktrees/
+.opencode/state.graph
+.opencode/results/

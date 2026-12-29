@@ -1,0 +1,11 @@
+# Preset: Laravel
+- **LANGUAGE:** `PHP 8.2+ (Laravel)`
+- **PACKAGE_MANAGER:** `composer`
+- **BUILD_CMD:** `npm run build`
+- **LINT_CMD:** `./vendor/bin/pint --test`
+- **TEST_CMD:** `php artisan test`
+- **IDIOMS:**
+  - Thin controllers: validate at the boundary with `FormRequest`, delegate business rules to single-purpose `Action` / `Service` classes.
+  - Keep Eloquent models focused on relationships/scopes; avoid burying complex workflows in model boot hooks or controllers.
+  - Use `DB::transaction` for multi-write invariants; prefer in-memory SQLite (`phpunit.xml`) so parallel worktree tests never collide.
+  - Worktree note: ensure `vendor/` is installed or symlinked and `.env.testing` is present in new worktrees.
