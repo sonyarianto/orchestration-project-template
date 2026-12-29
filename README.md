@@ -41,7 +41,8 @@ orchestration-project-template/
         ├── laravel.md
         ├── flutter.md
         ├── dotnet.md
-        └── blood.md
+        ├── blood.md
+        └── bend.md
 ```
 
 ## Quick Start
