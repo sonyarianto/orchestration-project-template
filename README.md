@@ -1,6 +1,6 @@
 # Orchestration Project Template
 
-A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow across AI coding agents (OpenCode, Claude Code, Codex, Pi, OMP, Kilo, Qoder, Mimo Code, Freebuff) and terminal multiplexers (Herdr, Rex, Dactyl).
+A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow across AI coding agents (OpenCode, Antigravity, Gemini CLI, Claude Code, Codex, Pi, OMP, Kilo, Qoder, Mimo Code, Qwen Code, Amp, Droid, Aider, Freebuff) and terminal multiplexers (Herdr, Rex, Dactyl).
 
 ## Architecture
 
@@ -8,6 +8,7 @@ A modular, language-agnostic project template implementing a decoupled **Pure Co
 orchestration-project-template/
 ├── AGENTS.md                           # Universal agent entry point (Codex, OpenCode, Pi, OMP, Kilo, etc.)
 ├── CLAUDE.md                           # Claude Code entry point (delegates to AGENTS.md)
+├── GEMINI.md                           # Antigravity & Gemini CLI entry point (delegates to AGENTS.md)
 ├── PROJECT_PROFILE.md                  # Per-project configuration (stack, commands, execution mode)
 ├── .github/
 │   ├── copilot-instructions.md         # GitHub Copilot entry point (delegates to AGENTS.md)
@@ -28,7 +29,7 @@ orchestration-project-template/
     ├── protocols/
     │   ├── multiplexer-loop.md         # Generic parallel worker + git worktree loop
     │   ├── multiplexers/               # Multiplexer adapters (herdr.md, rex.md, dactyl.md)
-    │   └── workers/                    # AI coding agent adapters (freebuff, opencode, claude, codex, pi, omp, kilo, qoder, mimo, custom)
+    │   └── workers/                    # AI coding agent adapters (freebuff, opencode, agy, gemini, claude, codex, pi, omp, kilo, qoder, mimo, qwen, amp, droid, aider, custom)
     └── presets/                        # Idiomatic stack presets (auto-discovered by new-project.sh)
         ├── generic.md
         ├── typescript.md
@@ -63,5 +64,5 @@ gh repo create my-app --template sonyarianto/orchestration-project-template
 3. Send **`EXECUTE`** to start the automated **Phase 2** wave pipeline.
 
 ### Using with Other Agents or Multiplexers
-- **Codex, Claude Code, Pi, OMP, Kilo, Qoder, Mimo Code:** Open the project directly—`AGENTS.md` and `CLAUDE.md` automatically load `PROJECT_PROFILE.md`, `.opencode/rules/`, and the `coordinator` workflow.
+- **Antigravity (`agy`), Gemini CLI, Codex, Claude Code, Pi, OMP, Kilo, Qoder, Mimo Code, Qwen Code, Amp, Droid, Aider:** Open the project directly—`AGENTS.md`, `GEMINI.md`, and `CLAUDE.md` automatically load `PROJECT_PROFILE.md`, `.opencode/rules/`, and the `coordinator` workflow.
 - **Parallel Multiplexer Workers (Herdr / Rex / Dactyl):** Set `EXECUTION_MODE: multiplexer-worker`, `MULTIPLEXER`, and `WORKER_AGENT` in `PROJECT_PROFILE.md`.
