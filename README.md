@@ -1,29 +1,29 @@
-# Project Template (Decoupled OpenCode + Herdr Coordinator)
+# Orchestration Project Template
 
-Template proyek yang modular, bahasa-agnostik, dan terpisah rapi antara konfigurasi proyek, standar engineering, protokol eksekusi, dan definisi agent.
+A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow for OpenCode, Herdr, Rex, and Freebuff.
 
-## Arsitektur Template
+## Architecture
 
 ```text
 orchestration-project-template/
-├── PROJECT_PROFILE.md                  # Konfigurasi per proyek (stack, commands, mode)
+├── PROJECT_PROFILE.md                  # Per-project configuration (stack, commands, execution mode)
 ├── scripts/
-│   └── new-project.sh                  # Generator proyek baru (--preset generic|typescript|go|rust|python)
+│   └── new-project.sh                  # Project generator (--preset <name>)
 └── .opencode/
-    ├── agents/                         # Ringkas & single-purpose
-    │   ├── coordinator.md              # Orkestrator wave & back-arc
-    │   ├── explorer.md                 # Riset & cross-examine (read-only)
-    │   ├── implementer.md              # Desain & implementasi
-    │   └── gatekeeper.md               # Verifikasi OBSERVE-then-ANALYZE
-    ├── rules/                          # Standar lintas bahasa (dipakai implementer & gatekeeper)
-    │   ├── thinking-frameworks.md      # System Thinking (A,E,R) & Surface Thinking (C,V,N)
-    │   ├── engineering-standards.md    # Pure core, no stubs, no suppressions, contract tests
-    │   └── cli-tui-guidelines.md       # Aturan khusus CLI/TUI (dimuat jika PROJECT_TYPE cli/tui)
+    ├── agents/                         # Concise, single-purpose agent definitions
+    │   ├── coordinator.md              # Multi-wave orchestrator & back-arc controller
+    │   ├── explorer.md                 # Read-only researcher & adversarial cross-examiner
+    │   ├── implementer.md              # Idiomatic designer & code/test implementer
+    │   └── gatekeeper.md               # OBSERVE-then-ANALYZE verification gate
+    ├── rules/                          # Language-agnostic engineering standards
+    │   ├── thinking-frameworks.md      # System Thinking (A, E, R) & Surface Thinking (C, V, N)
+    │   ├── engineering-standards.md    # Pure core, zero stubs/suppressions, contract-first tests
+    │   └── cli-tui-guidelines.md       # Loaded when PROJECT_TYPE is cli or tui
     ├── protocols/
-    │   ├── multiplexer-loop.md         # Alur umum worker paralel + git worktree
-    │   ├── multiplexers/               # Adapter multiplexer (herdr.md, rex.md)
-    │   └── workers/                    # Adapter AI coding agent (freebuff.md, opencode.md)
-    └── presets/                        # Konvensi idiomatik per bahasa (auto-discovered oleh new-project.sh)
+    │   ├── multiplexer-loop.md         # Generic parallel worker + git worktree loop
+    │   ├── multiplexers/               # Multiplexer adapters (herdr.md, rex.md)
+    │   └── workers/                    # AI coding agent adapters (freebuff.md, opencode.md)
+    └── presets/                        # Idiomatic stack presets (auto-discovered by new-project.sh)
         ├── generic.md
         ├── typescript.md
         ├── nextjs.md
@@ -37,7 +37,7 @@ orchestration-project-template/
         └── blood.md
 ```
 
-## Cara Pakai
+## Quick Start
 
 ```bash
 ./scripts/new-project.sh ../my-go-api --preset go
@@ -45,4 +45,13 @@ cd ../my-go-api
 opencode
 ```
 
-Di OpenCode, tekan `Tab` untuk memilih **`coordinator`**, diskusikan fitur di Phase 1, lalu ketik **`EXECUTE`**.
+Or create a new repository directly from this GitHub template:
+
+```bash
+gh repo create my-app --template sonyarianto/orchestration-project-template
+```
+
+In OpenCode:
+1. Press `Tab` to select the **`coordinator`** primary agent.
+2. Discuss scope and features in **Phase 1**.
+3. Send **`EXECUTE`** to start the automated **Phase 2** wave pipeline.

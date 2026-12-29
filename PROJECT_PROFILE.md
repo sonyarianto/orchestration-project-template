@@ -1,18 +1,18 @@
 # Project Profile (Customize Per Project)
 
-Edit file ini sebelum memulai proyek baru. `coordinator` dan seluruh subagent membaca file ini sebagai acuan toolchain, gate, dan mode eksekusi.
+Edit this file before starting a new project. `coordinator` and all subagents read this file for toolchain commands, boundaries, and execution mode.
 
 ## Identity
-- **PROJECT_NAME:** `<nama-proyek>`
+- **PROJECT_NAME:** `<project-name>`
 - **PROJECT_TYPE:** `<cli | tui | web-app | api-service | library | mobile>`
-- **DESCRIPTION:** `<deskripsi singkat proyek>`
+- **DESCRIPTION:** `<short project description>`
 
 ## Stack & Toolchain
 - **LANGUAGE:** `<TypeScript / Go / Rust / Python / etc.>`
-- **PACKAGE_MANAGER:** `<npm / pnpm / cargo / go / uv / etc.>`
-- **BUILD_CMD:** `<contoh: npm run build | cargo build | go build ./...>`
-- **LINT_CMD:** `<contoh: npm run lint | cargo clippy | golangci-lint run>`
-- **TEST_CMD:** `<contoh: npm test | cargo test | go test ./... | pytest>`
+- **PACKAGE_MANAGER:** `<npm / pnpm / cargo / go / uv / composer / etc.>`
+- **BUILD_CMD:** `<e.g. npm run build | cargo build | go build ./...>`
+- **LINT_CMD:** `<e.g. npm run lint | cargo clippy | golangci-lint run>`
+- **TEST_CMD:** `<e.g. npm test | cargo test | go test ./... | pytest>`
 
 ## Orchestration Mode
 - **EXECUTION_MODE:** `opencode-subagents` <!-- options: opencode-subagents | multiplexer-worker -->
