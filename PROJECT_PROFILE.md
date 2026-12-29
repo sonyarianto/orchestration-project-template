@@ -16,7 +16,7 @@ Edit this file before starting a new project. `coordinator` and all subagents re
 
 ## Orchestration Mode
 - **EXECUTION_MODE:** `opencode-subagents` <!-- options: opencode-subagents | multiplexer-worker -->
-- **MULTIPLEXER:** `herdr` <!-- used when EXECUTION_MODE=multiplexer-worker: herdr | rex -->
+- **MULTIPLEXER:** `herdr` <!-- used when EXECUTION_MODE=multiplexer-worker: herdr | rex | dactyl -->
 - **WORKER_AGENT:** `freebuff` <!-- used when EXECUTION_MODE=multiplexer-worker: freebuff | opencode | claude | codex | pi | omp | kilo | qoder | mimo | custom -->
 - **WORKTREE_POLICY:** `parallel-only` <!-- options: parallel-only | always | never -->
 

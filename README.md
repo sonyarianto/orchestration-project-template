@@ -1,6 +1,6 @@
 # Orchestration Project Template
 
-A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow across AI coding agents (OpenCode, Claude Code, Codex, Pi, OMP, Kilo, Qoder, Mimo Code, Freebuff) and terminal multiplexers (Herdr, Rex).
+A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow across AI coding agents (OpenCode, Claude Code, Codex, Pi, OMP, Kilo, Qoder, Mimo Code, Freebuff) and terminal multiplexers (Herdr, Rex, Dactyl).
 
 ## Architecture
 
@@ -23,7 +23,7 @@ orchestration-project-template/
     │   └── cli-tui-guidelines.md       # Loaded when PROJECT_TYPE is cli or tui
     ├── protocols/
     │   ├── multiplexer-loop.md         # Generic parallel worker + git worktree loop
-    │   ├── multiplexers/               # Multiplexer adapters (herdr.md, rex.md)
+    │   ├── multiplexers/               # Multiplexer adapters (herdr.md, rex.md, dactyl.md)
     │   └── workers/                    # AI coding agent adapters (freebuff, opencode, claude, codex, pi, omp, kilo, qoder, mimo, custom)
     └── presets/                        # Idiomatic stack presets (auto-discovered by new-project.sh)
         ├── generic.md
@@ -60,4 +60,4 @@ gh repo create my-app --template sonyarianto/orchestration-project-template
 
 ### Using with Other Agents or Multiplexers
 - **Codex, Claude Code, Pi, OMP, Kilo, Qoder, Mimo Code:** Open the project directly—`AGENTS.md` and `CLAUDE.md` automatically load `PROJECT_PROFILE.md`, `.opencode/rules/`, and the `coordinator` workflow.
-- **Parallel Multiplexer Workers (Herdr / Rex):** Set `EXECUTION_MODE: multiplexer-worker`, `MULTIPLEXER`, and `WORKER_AGENT` in `PROJECT_PROFILE.md`.
+- **Parallel Multiplexer Workers (Herdr / Rex / Dactyl):** Set `EXECUTION_MODE: multiplexer-worker`, `MULTIPLEXER`, and `WORKER_AGENT` in `PROJECT_PROFILE.md`.
