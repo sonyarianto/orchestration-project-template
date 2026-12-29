@@ -1,6 +1,6 @@
 # Orchestration Project Template
 
-A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow for OpenCode, Herdr, Rex, and Freebuff.
+A modular, language-agnostic project template implementing a decoupled **Pure Coordinator** multi-wave orchestration workflow across AI coding agents (OpenCode, Claude Code, Codex, Pi, OMP, Kilo, Qoder, Mimo Code, Freebuff) and terminal multiplexers (Herdr, Rex).
 
 ## Architecture
 
@@ -53,7 +53,11 @@ Or create a new repository directly from this GitHub template:
 gh repo create my-app --template sonyarianto/orchestration-project-template
 ```
 
-In OpenCode:
+### Using with OpenCode (Recommended)
 1. Press `Tab` to select the **`coordinator`** primary agent.
 2. Discuss scope and features in **Phase 1**.
 3. Send **`EXECUTE`** to start the automated **Phase 2** wave pipeline.
+
+### Using with Other Agents or Multiplexers
+- **Codex, Claude Code, Pi, OMP, Kilo, Qoder, Mimo Code:** Open the project directly—`AGENTS.md` and `CLAUDE.md` automatically load `PROJECT_PROFILE.md`, `.opencode/rules/`, and the `coordinator` workflow.
+- **Parallel Multiplexer Workers (Herdr / Rex):** Set `EXECUTION_MODE: multiplexer-worker`, `MULTIPLEXER`, and `WORKER_AGENT` in `PROJECT_PROFILE.md`.
