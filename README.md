@@ -6,6 +6,8 @@ A modular, language-agnostic project template implementing a decoupled **Pure Co
 
 ```text
 orchestration-project-template/
+├── AGENTS.md                           # Universal agent entry point (Codex, OpenCode, Pi, OMP, Kilo, etc.)
+├── CLAUDE.md                           # Claude Code entry point (delegates to AGENTS.md)
 ├── PROJECT_PROFILE.md                  # Per-project configuration (stack, commands, execution mode)
 ├── scripts/
 │   └── new-project.sh                  # Project generator (--preset <name>)
@@ -22,7 +24,7 @@ orchestration-project-template/
     ├── protocols/
     │   ├── multiplexer-loop.md         # Generic parallel worker + git worktree loop
     │   ├── multiplexers/               # Multiplexer adapters (herdr.md, rex.md)
-    │   └── workers/                    # AI coding agent adapters (freebuff.md, opencode.md)
+    │   └── workers/                    # AI coding agent adapters (freebuff, opencode, claude, codex, pi, omp, kilo, qoder, mimo, custom)
     └── presets/                        # Idiomatic stack presets (auto-discovered by new-project.sh)
         ├── generic.md
         ├── typescript.md
