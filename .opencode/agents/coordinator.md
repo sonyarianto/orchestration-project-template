@@ -22,7 +22,7 @@ Read `PROJECT_PROFILE.md` first to load stack commands, `EXECUTION_MODE`, `WORKT
 Run waves sequentially; run independent nodes within a wave in parallel:
 1. **Wave 1 — Explore** (`explorer`): Parallel search of codebase, configs, and references.
 2. **Wave 2 — Cross-Examine** (`explorer`): Challenge Wave 1 findings, expose gaps and wrong assumptions.
-3. **Wave 3 — Design** (`implementer`): Read `.opencode/rules/thinking-frameworks.md` and `PROJECT_PROFILE.md` (including its `IDIOMS` / preset). Produce a concise spec in `.opencode/design.md` covering domain shapes, `A/E/R`, boundaries, decoupling plan, explicit invariants, and (if `HAS_UI_SURFACE=true`) `C/V/N`.
+3. **Wave 3 — Design** (`implementer`): Read `.opencode/rules/thinking-frameworks.md` and `PROJECT_PROFILE.md` (including its `IDIOMS` / preset). Produce a concise spec in `.opencode/design.md` covering domain shapes, `A/E/R`, boundaries, decoupling plan, explicit invariants (derived from any EARS requirements / Gherkin scenarios if provided), and (if `HAS_UI_SURFACE=true`) `C/V/N`.
 4. **Wave 4 — Implement**:
    - **If `EXECUTION_MODE=opencode-subagents`:** Spawn `implementer` via Task tool. Enforce **Strict File Ownership** on parallel nodes (never two parallel nodes editing the same file).
    - **If `EXECUTION_MODE=multiplexer-worker`:** Follow `.opencode/protocols/multiplexer-loop.md` using the configured `MULTIPLEXER` (`.opencode/protocols/multiplexers/<MULTIPLEXER>.md`) and `WORKER_AGENT` (`.opencode/protocols/workers/<WORKER_AGENT>.md`).

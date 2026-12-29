@@ -9,6 +9,10 @@ orchestration-project-template/
 ├── AGENTS.md                           # Universal agent entry point (Codex, OpenCode, Pi, OMP, Kilo, etc.)
 ├── CLAUDE.md                           # Claude Code entry point (delegates to AGENTS.md)
 ├── PROJECT_PROFILE.md                  # Per-project configuration (stack, commands, execution mode)
+├── .github/
+│   ├── copilot-instructions.md         # GitHub Copilot entry point (delegates to AGENTS.md)
+│   └── ISSUE_TEMPLATE/
+│       └── backlog.md                  # Decoupled EARS + Gherkin feature/backlog issue template
 ├── scripts/
 │   └── new-project.sh                  # Project generator (--preset <name>)
 └── .opencode/

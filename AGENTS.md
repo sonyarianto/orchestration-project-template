@@ -10,5 +10,6 @@ Before planning, editing, or verifying code, read:
 
 ## Orchestration Workflow
 - If running as the primary coordinator (e.g., OpenCode `coordinator`, Codex, Claude Code, Pi, OMP, Kilo, Qoder, or Mimo Code), follow `.opencode/agents/coordinator.md` (Phase 1 discussion -> `EXECUTE` -> 5-wave pipeline with gate verification).
+- When a task/issue includes **EARS** requirements or **Gherkin** scenarios (see `.github/ISSUE_TEMPLATE/backlog.md`), map them directly into Wave 3 invariants and Wave 4/5 acceptance tests.
 - Never bypass `BUILD_CMD`, `LINT_CMD`, or `TEST_CMD` defined in `PROJECT_PROFILE.md`.
 - Never read paths listed in `DENY_READ` (`.env*`, `secrets/`, `*.pem`, `*.key`).
